@@ -1,483 +1,204 @@
 <!DOCTYPE html>
-<html lang="ru">
-
+<html lang="en" class="dark" data-lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Портфолио Маноа</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="Наймите молодого профессионала" name="keywords">
-    <meta content="Наймите молодого профессионала" name="description">
-
-    <!-- Favicon -->
-    <link href="./../img/logo.png" rel="icon">
-
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet"> 
-
-    <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-
-    <!-- Libraries Stylesheet -->
-    <link href="./../lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="./../lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="./../css/style.css" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manoa Fa | Web developer and IT consultant, founder of S.Innovation</title>
+<meta name="description" content="I design and build fast, animated websites and learning platforms for schools, nonprofits and brands. Founder of S.Innovation. See ISCAM Learning, Rebuild &amp; Restore Madagascar, Owazis and more.">
+<link rel="canonical" href="https://manoafa.github.io/">
+<link rel="alternate" hreflang="en" href="https://manoafa.github.io/">
+<link rel="alternate" hreflang="fr" href="https://manoafa.github.io/fr/">
+<link rel="alternate" hreflang="mg" href="https://manoafa.github.io/mg/">
+<link rel="alternate" hreflang="ru" href="https://manoafa.github.io/ru/">
+<link rel="alternate" hreflang="x-default" href="https://manoafa.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Manoa Fa | Web developer and IT consultant, founder of S.Innovation">
+<meta property="og:description" content="I design and build fast, animated websites and learning platforms for schools, nonprofits and brands. Founder of S.Innovation. See ISCAM Learning, Rebuild &amp; Restore Madagascar, Owazis and more.">
+<meta property="og:url" content="https://manoafa.github.io/">
+<meta property="og:image" content="https://manoafa.github.io/assets/img/og.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E0C13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF0F5" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme'),d=document.documentElement;if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';if(t==='light')d.classList.remove('dark')}catch(e){}</script>
+<script>try{var p=localStorage.getItem("lang"),m={"fr":"/fr/","mg":"/mg/","ru":"/ru/"};if(!p){var L=navigator.languages||[navigator.language];for(var i=0;i<L.length;i++){var c=(L[i]||"").slice(0,2).toLowerCase();if(c==="en")break;if(m[c]){location.replace(m[c]+location.hash);break}}}else if(m[p])location.replace(m[p]+location.hash)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612240238">
+<link rel="preload" href="/assets/portrait.bin" as="fetch" type="application/octet-stream" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Manoa Fa", "url": "https://manoafa.github.io/", "image": "https://manoafa.github.io/assets/img/manoa.jpg", "jobTitle": "Web developer and IT consultant", "description": "I design and build fast, animated websites and learning platforms for schools, nonprofits and brands. Founder of S.Innovation. See ISCAM Learning, Rebuild & Restore Madagascar, Owazis and more.", "email": "mailto:manoafa@vk.com", "worksFor": {"@type": "Organization", "name": "S.Innovation", "url": "https://sinnov.info/"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Chandigarh University"}, {"@type": "CollegeOrUniversity", "name": "Maharishi Markandeshwar University"}], "knowsLanguage": ["mg", "fr", "en", "ru", "hi"], "sameAs": ["https://www.linkedin.com/in/manoa-fa/", "https://github.com/manoafa"]}</script>
 </head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="51" oncontextmenu="return false">
-    <!-- Navbar Start -->
-    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-lg-5">
-        <a href="index.html" class="navbar-brand ml-lg-3">
-            <h1 class="m-0 display-5"><span class="text-secondary">Маноа </span> Фа</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
-            <div class="navbar-nav m-auto py-0">
-                <a href="#about" class="nav-item nav-link">Обо мне</a>
-                <!-- <a href="#qualification" class="nav-item nav-link">Качество</a> -->
-                <a href="#skill" class="nav-item nav-link">Навык</a>
-                <a href="#service" class="nav-item nav-link">Услуга</a>
-                <a href="#portfolio" class="nav-item nav-link">Портфолио</a>
-                <a href="#testimonial" class="nav-item nav-link">Обзор</a>
-                <a href="#contact" class="nav-item nav-link">Контакт</a>
-                <a href="./en/" class="nav-item nav-link"><img src="img/uk.png" alt="EN" width="40" height="25"></a>
-            </div>
-            <a href="#contact" class="btn btn-outline-primary d-none d-lg-block">Найми меня</a>
-        </div>
-    </nav>
-    <!-- Navbar End -->
+<canvas id="dots" class="dots" aria-hidden="true"></canvas>
 
-    <!-- Header Start -->
-    <div class="container-fluid bg-primary d-flex align-items-center mb-5 py-5" id="home" style="min-height: 100vh;">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-5 px-5 pl-lg-0 pb-5 pb-lg-0">
-                    <img class="img-fluid w-100 rounded-circle shadow-sm" src="./../img/MyID.png" alt="">
-                </div>
-                <div class="col-lg-7 text-center text-lg-left">
-                    <h3 class="text-white font-weight-normal mb-3">Привет, Я</h3>
-                    <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke: 2px #ffffff;">Маноа</h1>
-                    <h1 class="typed-text-output d-inline font-weight-lighter text-white"></h1>
-                    <div class="typed-text d-none">Веб-дизайнер, Веб-разработчик, Full Stack разработчик, Дизайнер приложений, Разработчик приложений</div>
-                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start pt-5">
-                        <a href="RU-CV.pdf" target="_blank" class="btn btn-outline-light mr-5">Скачать резюме</a>
-                    </div>
-                </div>
-            </div>
+<header class="nav" id="nav">
+  <a class="nav__brand" href="/#top" aria-label="Manoa Fa">
+    <span class="mono" aria-hidden="true">MF</span><span class="nav__name">Manoa Fa</span>
+  </a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav__tools">
+    <details class="lang" id="lang">
+      <summary aria-label="Language"><span class="lang__code">EN</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul><li><a href="/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/mg/" hreflang="mg" lang="mg" data-lang="mg">Malagasy</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li></ul>
+    </details>
+    <button class="icon-btn" id="theme" type="button" aria-label="Switch between light and dark">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <a class="btn btn--accent nav__cta" href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero: pinned while the dot portrait breaks up into the constellation. -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero__stage">
+      <h1 class="hero__name" id="hero-title" aria-label="Manoa Fa">
+        <span class="hero__first" aria-hidden="true">MANOA</span>
+        <span class="hero__last" aria-hidden="true">FA</span>
+      </h1>
+      <span class="hero__orb" aria-hidden="true"></span>
+      <img class="hero__fallback" src="/assets/img/manoa.jpg" alt="Portrait of Manoa Fa, drawn in moving dots" width="600" height="600">
+      <span class="sr-only" role="img" aria-label="Portrait of Manoa Fa, drawn in moving dots"></span>
+      <div class="hero__copy">
+        <p class="kicker">Web developer and IT consultant</p>
+        <p class="hero__line">I build websites people remember, and come back to.</p>
+        <p class="hero__sub">Founder of S.Innovation. Since 2020 I have designed and shipped websites, learning platforms and tools for schools, nonprofits and brands.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent" href="#work">See my work</a>
+          <a class="btn btn--ghost" href="mailto:manoafa@vk.com">Email me</a>
         </div>
+      </div>
+      <p class="hero__scroll" aria-hidden="true"><span></span>Scroll</p>
+      <div class="hero__story">
+        <h2>Every dot finds its place.</h2>
+        <p>That is how I work. I listen first, then put each detail where it belongs, until the whole picture makes sense to the people who use it.</p>
+      </div>
     </div>
-    <!-- Header End -->
+  </section>
 
-    <!-- About Start -->
-    <div class="container-fluid py-5" id="about">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #343a40;">О</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Обо Мне</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-lg-5 pb-4 pb-lg-0">
-                    <img class="img-fluid rounded w-100" src="./../img/profile.jpg" alt="">
-                </div>
-                <div class="col-lg-7">
-                    <h3 class="mb-4">UI/UX Дизайнер и Разработчик Веб/Приложений</h3>
-                    <p class="text-justify">Моя главная цель, как молодого и амбициозного разработчика, — упростить передовые технологии, сделав их более доступными и приятными для всех. Я делаю это, тщательно разрабатывая интерфейсы, которые излучают уверенность и позволяют пользователям выполнять действия плавно и эффективно. Мое знание различных языков программирования в сочетании с умением использовать необходимые инструменты позволяют мне безупречно выполнять процессы кодирования и разработки. После этого я тщательно тестирую продукт и впоследствии развертываю наиболее усовершенствованную версию, соответствующую отраслевым стандартам и удовлетворяющую потребностям конечных пользователей.</p>
-                    <div class="row mb-3">
-                        <div class="col-sm-6 py-2"><h6>Имя: <span class="text-secondary">Маноа</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Степень: <span class="text-secondary">Магистр Компьютерных Наук</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Опыт: <span class="text-secondary">3.5 года</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Электронная почта: <span class="text-secondary">manoafa@vk.com</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Внештатный: <span class="text-secondary">Доступный</span></h6></div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <section class="stats" aria-label="In numbers">
+    <div class="wrap stats__grid">
+      <div class="stat reveal"><span class="stat__v" data-count="2020" data-static="1">2020</span><span class="stat__l">building for clients since</span></div>
+      <div class="stat reveal"><span class="stat__v" data-count="7">7</span><span class="stat__l">projects on this page</span></div>
+      <div class="stat reveal"><span class="stat__v" data-count="5">5</span><span class="stat__l">languages I speak</span></div>
     </div>
-    <!-- About End -->
+  </section>
 
-
-    <!-- Qualification Start -->
-    <!-- <div class="container-fluid py-5" id="qualification">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #343a40;">Качество</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Образование и Опыт</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <h3 class="mb-4">Мое Образование</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Магистр Компьютерных Приложений</h5>
-                            <p class="mb-2"><strong>Чандигархский Университет</strong> | <small>2020 - 2022</small></p>
-                            <p class="text-justify">Степень магистра направлена на предоставление студентам необходимых навыков и знаний, чтобы преуспеть в разработке веб-сайтов и приложений. В нем подчеркивается важность языков программирования, инструментов и фреймворков, а также принципов проектирования, ориентированных на пользователя. Выпускники будут хорошо подготовлены к постоянно меняющейся сфере разработки веб-сайтов и приложений.</p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Бакалавр в области Компьютерных Приложений</h5>
-                            <p class="mb-2"><strong>Университет Махариши Маркандешвара</strong> | <small>2017 - 2020</small></p>
-                            <p class="text-justify">Моя степень бакалавра обеспечила всестороннее введение в мир информационных технологий, предлагая широкий обзор различных концепций и парадигм программирования. Это фундаментальное образование дало мне разнообразный набор навыков, применимых к широкому спектру ролей и обязанностей в сфере ИТ.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h3 class="mb-4">Мой Опыт</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">ИТ консультант</h5>
-                            <p class="mb-2"><strong>S. Innovation</strong> | <small>июль 2020 - настоящего времени</small></p>
-                            <ul><li>Анализ требований клиентов для определения ИТ-решений, соответствующих их бизнес-целям.</li>
-                                <li>Разработаны и внедрены ИТ-системы для повышения эффективности и производительности</li>
-                                <li>Обеспечена постоянная поддержка и обслуживание для обеспечения бесперебойной работы ИТ-систем.</li></ul>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Веб-разработчик</h5>
-                            <p class="mb-2"><strong>Посольство Республики Мадагаскар в Индии</strong> | <small>июнь 2021 - июль 2021</small></p>
-                            <p class="text-justify">I undertook a voluntary initiative to develop a website for the Embassy of the Republic of Madagascar with the goal of facilitating seamless communication between the Embassy and the Diaspora, while also elevating the country's visibility and promoting its unique offerings.</p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">IT Consultant</h5>
-                            <p class="mb-2"><strong>S. Innovation</strong> | <small>Jul 2020 - Present</small></p>
-                            <p class="text-justify">In my role as an IT consultant, my foremost responsibility is to assimilate the specific requirements of each client and offer sound recommendations and solutions that align with their business objectives.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div> -->
-    <!-- Qualification End -->
-
-
-    <!-- Skill Start -->
-    <div class="container-fluid py-5" id="skill">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #343a40;">Навыки</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Мои навыки</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-md-6">
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">HTML</h6>
-                            <h6 class="font-weight-bold">95%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">CSS</h6>
-                            <h6 class="font-weight-bold">85%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">PHP</h6>
-                            <h6 class="font-weight-bold">90%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Javascript</h6>
-                            <h6 class="font-weight-bold">90%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">React JS</h6>
-                            <h6 class="font-weight-bold">80%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Wordpress</h6>
-                            <h6 class="font-weight-bold">85%</h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-info" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <!-- Work: vertical scroll moves the cards sideways. -->
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="work__pin">
+      <div class="wrap work__head">
+        <h2 class="h2" id="work-title">Selected work</h2>
+        <p class="lead">Real projects. Keep scrolling and they slide past.</p>
+      </div>
+      <div class="work__viewport">
+        <ol class="work__track" id="track"><li class="card" data-tilt>
+  <div class="card__shot"><span class="card__bar" aria-hidden="true"><i></i><i></i><i></i><b>sinnov.info</b></span><img src="/assets/img/work/sinnov.jpg" alt="S.Innovation" loading="lazy" width="1440" height="900"></div>
+  <div class="card__body"><p class="card__tag"><span>01</span> My studio</p><h3>S.Innovation</h3><p>My studio&#x27;s own site: a hero drawn in particles, a scroll story and an amber trail, in four languages, deployed to its server on every push.</p><p class="card__stack">Next.js · Canvas · CI/CD</p><a class="card__link" href="https://sinnov.info/" target="_blank" rel="noopener">Visit sinnov.info <span aria-hidden="true">↗</span></a></div>
+</li>
+<li class="card" data-tilt>
+  <div class="card__shot"><span class="card__bar" aria-hidden="true"><i></i><i></i><i></i><b>learning.iscam.mg</b></span><img src="/assets/img/work/iscam-home.jpg" alt="ISCAM Learning" loading="lazy" width="1440" height="900"></div>
+  <div class="card__body"><p class="card__tag"><span>02</span> Education</p><h3>ISCAM Learning</h3><p>The online learning platform of ISCAM Business School: courses, enrolment and progress in one place.</p><p class="card__stack">LMS · PHP · SQL</p><a class="card__link" href="https://learning.iscam.mg/" target="_blank" rel="noopener">Visit learning.iscam.mg <span aria-hidden="true">↗</span></a></div>
+</li>
+<li class="card" data-tilt>
+  <div class="card__shot"><span class="card__bar" aria-hidden="true"><i></i><i></i><i></i><b>rnr.mg</b></span><img src="/assets/img/work/rnr-desktop.jpg" alt="Rebuild &amp; Restore Madagascar" loading="lazy" width="1440" height="900"></div>
+  <div class="card__body"><p class="card__tag"><span>03</span> Nonprofit</p><h3>Rebuild &amp; Restore Madagascar</h3><p>A site that tells the organisation&#x27;s story and opens it to donors and volunteers around the world.</p><p class="card__stack">WordPress · SEO</p><a class="card__link" href="https://rnr.mg/" target="_blank" rel="noopener">Visit rnr.mg <span aria-hidden="true">↗</span></a></div>
+</li>
+<li class="card" data-tilt>
+  <div class="card__shot"><span class="card__bar" aria-hidden="true"><i></i><i></i><i></i><b>owazis.com</b></span><img src="/assets/img/work/owazis-desktop.jpg" alt="Owazis" loading="lazy" width="1440" height="900"></div>
+  <div class="card__body"><p class="card__tag"><span>04</span> Product brand</p><h3>Owazis</h3><p>A young iced-tea brand presented like an international label, with a page that brings in retailers and distributors.</p><p class="card__stack">Brand site · B2B</p><a class="card__link" href="https://owazis.com/" target="_blank" rel="noopener">Visit owazis.com <span aria-hidden="true">↗</span></a></div>
+</li>
+<li class="card" data-tilt>
+  <div class="card__shot"><span class="card__bar" aria-hidden="true"><i></i><i></i><i></i><b>ISCAM virtual campus tour</b></span><img src="/assets/img/work/iscam-360.jpg" alt="ISCAM virtual campus tour" loading="lazy" width="1440" height="900"></div>
+  <div class="card__body"><p class="card__tag"><span>05</span> Education</p><h3>ISCAM virtual campus tour</h3><p>A 360° tour, so future students can walk around the campus before they ever visit.</p><p class="card__stack">360° · WebGL</p><span class="card__link card__link--off">Screenshot</span></div>
+</li>
+<li class="card" data-tilt>
+  <div class="card__shot"><span class="card__bar" aria-hidden="true"><i></i><i></i><i></i><b>ISCAM admissions</b></span><img src="/assets/img/work/iscam-admissions.jpg" alt="ISCAM admissions" loading="lazy" width="1440" height="900"></div>
+  <div class="card__body"><p class="card__tag"><span>06</span> Education</p><h3>ISCAM admissions</h3><p>The admission pages: each step, the documents to provide, and the application online.</p><p class="card__stack">Forms · UX</p><span class="card__link card__link--off">Screenshot</span></div>
+</li>
+<li class="card" data-tilt>
+  <div class="card__shot"><span class="card__bar" aria-hidden="true"><i></i><i></i><i></i><b>Embassy of Madagascar in India</b></span><img src="/assets/img/work/embassy.jpg" alt="Embassy of Madagascar in India" loading="lazy" width="1440" height="900"></div>
+  <div class="card__body"><p class="card__tag"><span>07</span> Public sector, volunteer</p><h3>Embassy of Madagascar in India</h3><p>A volunteer project: a website that connects the embassy with the diaspora and presents what the country offers.</p><p class="card__stack">HTML · CSS · JS</p><span class="card__link card__link--off">Screenshot</span></div>
+</li></ol>
+      </div>
+      <div class="wrap work__progress" aria-hidden="true"><span id="workbar"></span></div>
     </div>
-    <!-- Skill End -->
+  </section>
 
-
-    <!-- Services Start -->
-    <div class="container-fluid pt-5" id="service">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #343a40;">Услуга</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Мои Услуги</h1>
-            </div>
-            <div class="row pb-3">
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-laptop service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Веб-дизайн</h4>
-                    </div>
-                    <p>Создавайте визуально привлекательные, удобные и функциональные веб-сайты, которые эффективно передают послание владельца веб-сайта или организации.</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="#contact">Узнать больше</a>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-laptop-code service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Веб-разработка</h4>
-                    </div>
-                    <p>Создайте и поддерживайте веб-сайт, используя языки программирования, системы управления контентом, базы данных и веб-серверы для создания надежных, безопасных и масштабируемых веб-сайтов.</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="#contact">Узнать больше</a>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fab fa-2x fa-android service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Дизайн Приложений</h4>
-                    </div>
-                    <p>Создавайте привлекательные, интуитивно понятные и эстетически приятные мобильные приложения, отвечающие требованиям и предпочтениям целевой базы пользователей приложения.</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="#contact">Узнать больше</a>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fab fa-2x fa-apple service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Разработка Приложений</h4>
-                    </div>
-                    <p>Разработайте надежное, эффективное и удобное для пользователя приложение, которое соответствует новейшим стандартам и передовым практикам мобильной разработки, а также удовлетворяет требованиям и ожиданиям пользователей.</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="#contact">Узнать больше</a>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-search service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">SEO</h4>
-                    </div>
-                    <p>Оптимизируйте веб-сайты, чтобы повысить их видимость и рейтинг в поисковой выдаче, провести исследование ключевых слов, оптимизировать элементы на странице, создать высококачественные обратные ссылки, а также улучшить удобство использования веб-сайта и отзывчивость мобильных устройств.</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="#contact">Узнать больше</a>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-edit service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Создание Kонтента</h4>
-                    </div>
-                    <p>Создавайте высококачественный, привлекательный и информативный контент, отвечающий потребностям и интересам целевой аудитории, учитывая тон, голос и стиль, соответствующие посланиям и ценностям бренда, а также оптимизируйте контент для поисковых систем.</p>
-                    <a class="border-bottom border-primary text-decoration-none" href="#contact">Узнать больше</a>
-                </div>
-            </div>
-        </div>
+  <section class="journey" id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <h2 class="h2 reveal" id="journey-title">Journey</h2>
+      <p class="lead reveal">Work and study, most recent first.</p>
+      <div class="journey__line" id="jline">
+        <span class="journey__rail" aria-hidden="true"><span class="journey__fill"></span><span class="journey__dot"></span></span>
+        <ol class="journey__list"><li class="jhead reveal">Work</li>
+<li class="jitem reveal" data-kind="work"><span class="jitem__when">2020 – now</span><div><h3>Founder and IT consultant</h3><p class="jitem__org">S.Innovation</p><p>I turn each client&#x27;s goals into the right website, tools and training, then build them and keep them running.</p></div></li>
+<li class="jitem reveal" data-kind="work"><span class="jitem__when">2021 – now</span><div><h3>IT consultant and web developer</h3><p class="jitem__org">ISCAM Business School</p><p>The learning platform, the virtual campus tour, and help whenever the website needs fixing or speeding up.</p></div></li>
+<li class="jitem reveal" data-kind="work"><span class="jitem__when">2022</span><div><h3>Associate, business development</h3><p class="jitem__org">Signicent</p><p>Online campaigns to find new clients, and care to keep them for the long term.</p></div></li>
+<li class="jitem reveal" data-kind="work"><span class="jitem__when">2020 – 2022</span><div><h3>Local brand manager</h3><p class="jitem__org">World Study Union</p><p>Social media, and one-to-one advice for students planning to study abroad.</p></div></li>
+<li class="jitem reveal" data-kind="work"><span class="jitem__when">2021</span><div><h3>Volunteer web developer</h3><p class="jitem__org">Embassy of Madagascar in India</p><p>A website to bring the embassy and the diaspora closer.</p></div></li>
+<li class="jitem reveal" data-kind="work"><span class="jitem__when">2020</span><div><h3>Web developer</h3><p class="jitem__org">Radio Madagascar ho an&#x27;i Kristy</p><p>A website so listeners far away can follow the programmes online.</p></div></li>
+<li class="jhead reveal">Study</li>
+<li class="jitem reveal" data-kind="study"><span class="jitem__when">2023</span><div><h3>Russian language course</h3><p class="jitem__org">HSE University, Nizhny Novgorod</p></div></li>
+<li class="jitem reveal" data-kind="study"><span class="jitem__when">2020 – 2022</span><div><h3>Master in Computer Applications</h3><p class="jitem__org">Chandigarh University</p><p>Web and app development, from programming languages to user-centred design.</p></div></li>
+<li class="jitem reveal" data-kind="study"><span class="jitem__when">2017 – 2020</span><div><h3>Bachelor in Computer Applications</h3><p class="jitem__org">Maharishi Markandeshwar University</p><p>A broad foundation in programming and information technology.</p></div></li></ol>
+      </div>
     </div>
-    <!-- Services End -->
+  </section>
 
-
-    <!-- Portfolio Start -->
-    <div class="container-fluid pt-5 pb-3" id="portfolio">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #343a40;">Галерея</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Мое Портфолио</h1>
-            </div>
-            <div class="row">
-                <div class="col-12 text-center mb-2">
-                    <ul class="list-inline mb-4" id="portfolio-flters">
-                        <li class="btn btn-sm btn-outline-primary m-1 active"  data-filter="*">Все</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".first">Дизайн</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".second">Разработка</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".third">Маркетинг</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="row portfolio-container">
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="./../img/Learning.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="./../img/Learning.png" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="./../img/Embassy.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="./../img/Embassy.png" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="./../img/Inscription.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="./../img/Inscription.png" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="./../img/360.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="./../img/360.png" data-lightbox="portfolio">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <section class="say" aria-labelledby="say-title">
+    <div class="wrap">
+      <h2 class="h2 reveal" id="say-title">What clients say</h2>
+      <div class="say__grid"><figure class="quote reveal"><span class="quote__mark" aria-hidden="true">“</span><blockquote>Professional delivery on our web and training needs. Results-focused and easy to work with.</blockquote>
+  <figcaption><img src="/assets/img/clients/iscam.png" alt="" width="44" height="44" loading="lazy"><span><b>Misandratra</b>Digital Lead, ISCAM</span></figcaption></figure>
+<figure class="quote reveal"><span class="quote__mark" aria-hidden="true">“</span><blockquote>We truly appreciate S.Innovation&#x27;s work. It gave us the opportunity to reach an international audience and help people discover our organisation and the impact we create in Madagascar.</blockquote>
+  <figcaption><img src="/assets/img/clients/RnR.png" alt="" width="44" height="44" loading="lazy"><span><b>Manoa Johanna</b>Founder, Rebuild &amp; Restore Madagascar</span></figcaption></figure>
+<figure class="quote reveal"><span class="quote__mark" aria-hidden="true">“</span><blockquote>Practical training that matched our team&#x27;s reality. We saw better collaboration within weeks.</blockquote>
+  <figcaption><img src="/assets/img/clients/RMK.png" alt="" width="44" height="44" loading="lazy"><span><b>Camille Ratsimbazafy</b>CEO, RMK</span></figcaption></figure></div>
     </div>
-    <!-- Portfolio End -->
+  </section>
 
-
-    <!-- Testimonial Start -->
-    <div class="container-fluid py-5" id="testimonial">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #343a40;">Обзор</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Клиенты говорят</h1>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="owl-carousel testimonial-carousel">
-                        <div class="text-center">
-                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
-                            <h4 class="font-weight-light mb-4">Быстро и превосходно. Даже с небольшими изменениями в наших спецификациях компания Manoa все же смогла разработать решение, и я с нетерпением жду возможности снова поработать с вами.</h4>
-                            <img class="img-fluid rounded-circle mx-auto mb-3" src="./../img/testimonial.png" style="width: 80px; height: 80px;">
-                            <h5 class="font-weight-bold m-0">Тахина Р.</h5>
-                            <span></span>
-                        </div>
-                        <div class="text-center">
-                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
-                            <h4 class="font-weight-light mb-4">Это, несомненно, то, что вы ищете, если вам нужно что-то быстрое, но при этом качественное.</h4>
-                            <img class="img-fluid rounded-circle mx-auto mb-3" src="./../img/testimonial.png" style="width: 80px; height: 80px;">
-                            <h5 class="font-weight-bold m-0">Дэнн С.</h5>
-                            <span></span>
-                        </div>
-                        <div class="text-center">
-                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
-                            <h4 class="font-weight-light mb-4">Вы не пожалеете о сотрудничестве с ним, поскольку он знает, что вам нужно, даже если вы сами этого не знаете.</h4>
-                            <img class="img-fluid rounded-circle mx-auto mb-3" src="./../img/testimonial.png" style="width: 80px; height: 80px;">
-                            <h5 class="font-weight-bold m-0">Роуз З.</h5>
-                            <span></span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <section class="tools" aria-labelledby="tools-title">
+    <div class="wrap">
+      <h2 class="h2 reveal" id="tools-title">Toolbox</h2>
+      <p class="lead reveal">What I reach for, depending on the job.</p>
     </div>
-    <!-- Testimonial End -->
+    <div class="marquee" aria-hidden="false"><ul><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>WebGL</li><li>Canvas</li><li>Framer Motion</li><li>HTML5</li><li>CSS3 / SCSS</li><li>JavaScript</li></ul><ul aria-hidden="true"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>WebGL</li><li>Canvas</li><li>Framer Motion</li><li>HTML5</li><li>CSS3 / SCSS</li><li>JavaScript</li></ul></div>
+<div class="marquee marquee--rev" aria-hidden="true"><ul><li>PHP</li><li>WordPress</li><li>Python</li><li>SQL</li><li>Docker</li><li>Linux</li><li>nginx</li><li>GitHub Actions</li><li>Git</li><li>Java</li><li>C / C++</li><li>Android</li><li>SEO</li></ul><ul aria-hidden="true"><li>PHP</li><li>WordPress</li><li>Python</li><li>SQL</li><li>Docker</li><li>Linux</li><li>nginx</li><li>GitHub Actions</li><li>Git</li><li>Java</li><li>C / C++</li><li>Android</li><li>SEO</li></ul></div>
+  </section>
 
-    <!-- Contact Start -->
-    <div class="container-fluid py-5" id="contact">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #343a40;">Контакт</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Свяжитесь со мной</h1>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="linktree">
-                        <a href="https://linkedin.com/in/manoa-fa/" class="link">
-                            <img src="./../img/linkedin.png" alt="LinkedIn">
-                        </a>
-                        <a href="https://github.com/manoafa" class="link">
-                            <img src="./../img/github.png" alt="GitHub">
-                        </a>
-                        <a href="https://facebook.com/manoa.fan" class="link">
-                            <img src="./../img/facebook.png" alt="Facebook">
-                        </a>
-                        <a href="https://www.instagram.com/manoa_fa/" class="link">
-                            <img src="./../img/instagram.png" alt="Instagram">
-                        </a>
-                
-                        <a href="#" class="link">
-                            <img src="./../img/whatsapp.png" alt="WhatsApp">
-                        </a>
-                
-                        <a href="https://t.me/manoafa" class="link">
-                            <img src="./../img/telegram.png" alt="Telegram">
-                        </a>
-                    </div>
-
-                </div>
-            </div>
-        </div>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact__inner">
+      <div class="contact__copy">
+        <p class="kicker">Contact</p>
+        <h2 class="contact__title" id="contact-title">Have a project in mind?</h2>
+        <p class="lead">Tell me what you want people to feel, and what you want them to do. One email is enough to start.</p>
+        <a class="mail" href="mailto:manoafa@vk.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>manoafa@vk.com</span></a>
+        <button class="copy" type="button" id="copy" data-email="manoafa@vk.com" data-done="Copied">Copy the address</button>
+        <p class="elsewhere"><span>Elsewhere</span>
+          <a href="https://www.linkedin.com/in/manoa-fa/" rel="me noopener" target="_blank">LinkedIn</a>
+          <a href="https://github.com/manoafa" rel="me noopener" target="_blank">GitHub</a>
+        </p>
+      </div>
+      <div class="contact__at" aria-hidden="true"></div>
     </div>
-    <!-- Contact End -->
+    <footer class="foot wrap">
+      <p>© <span id="year">2026</span> Manoa Fa. Hand-built with HTML, CSS and WebGL. No template.</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </section>
+</main>
 
-
-    <!-- Footer Start -->
-    <div class="container-fluid bg-primary text-white mt-5 py-5 px-sm-3 px-md-5">
-        <div class="container text-center py-5">
-            <div class="d-flex justify-content-center mb-4">
-                <a class="btn btn-light btn-social mr-2" href="#"><i class="fab fa-twitter"></i></a>
-                <a class="btn btn-light btn-social mr-2" href="https://www.facebook.com/manoa.fan/"><i class="fab fa-facebook-f"></i></a>
-                <a class="btn btn-light btn-social mr-2" href="https://www.linkedin.com/in/manoa-fa/"><i class="fab fa-linkedin-in"></i></a>
-                <a class="btn btn-light btn-social" href="https://www.instagram.com/manoa_fa/"><i class="fab fa-instagram"></i></a>
-            </div>
-            <div class="d-flex justify-content-center mb-3">
-                <a class="text-white" href="#">Конфиденциальность</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">Условия</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">ЧаВо</a>
-                <span class="px-3">|</span>
-                <a class="text-white" href="#">Помощь</a>
-            </div>
-            <p class="m-0">&copy; <a class="text-white font-weight-bold" href="#">Маноа Фа</a>. Все Права Защищены
-            </p>
-        </div>
-    </div>
-    <!-- Footer End -->
-
-    <!-- Scroll to Bottom -->
-    <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
-
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-outline-dark px-0 back-to-top"><i class="fa fa-angle-double-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-    <script src="./../lib/typed/typed.min.js"></script>
-    <script src="./../lib/easing/easing.min.js"></script>
-    <script src="./../lib/waypoints/waypoints.min.js"></script>
-    <script src="./../lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="./../lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="./../lib/lightbox/js/lightbox.min.js"></script>
-
-    <!-- Contact Javascript File -->
-    <script src="./../mail/jqBootstrapValidation.min.js"></script>
-    <script src="./../mail/contact.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="./../js/main.js"></script>
+<script src="/assets/js/site.js?v=202612240238" defer></script>
+<script src="/assets/js/dots.js?v=202612240238" defer></script>
 </body>
-
 </html>
