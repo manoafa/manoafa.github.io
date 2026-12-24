@@ -41,12 +41,12 @@
   const cio = new IntersectionObserver((entries) => entries.forEach((en) => {
     if (!en.isIntersecting) return
     cio.unobserve(en.target)
-    const el = en.target, to = parseFloat(el.dataset.count)
+    const el = en.target, to = parseFloat(el.dataset.count), suffix = el.dataset.count.replace(/^[\d.]+/, '')
     if (reduced || !isFinite(to)) return
     const t0 = performance.now()
     const step = (now) => {
       const k = clamp01((now - t0) / 1400)
-      el.textContent = String(Math.round(to * (1 - Math.pow(1 - k, 3))))
+      el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))) + suffix
       if (k < 1) requestAnimationFrame(step)
     }
     requestAnimationFrame(step)

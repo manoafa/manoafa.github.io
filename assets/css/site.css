@@ -144,7 +144,7 @@ main > section:not(.hero) { position: relative; z-index: 2; }
 /* Stats */
 .stats { padding: clamp(40px, 8vh, 90px) 0; }
 .stats__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-top: 34px; padding-bottom: 34px; }
-.stat { display: flex; flex-direction: column; gap: 6px; }
+.stat { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
 .stat__v { font: 800 clamp(44px, 6.4vw, 96px)/1 var(--display); letter-spacing: -.04em; color: var(--accent-ink); }
 .stat__l { color: var(--faint); font-size: 15px; }
 
@@ -252,6 +252,7 @@ main > section:not(.hero) { position: relative; z-index: 2; }
   .hero__scroll { display: none; }
   .stats__grid { grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
   .stat__l { font-size: 13px; line-height: 1.35; }
+  .stat__v { font-size: clamp(24px, 8.4vw, 56px); }
   .say__grid { grid-template-columns: 1fr; }
   .card { width: 78vw; }
   .jitem { grid-template-columns: 1fr; gap: 6px; }

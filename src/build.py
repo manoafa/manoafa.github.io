@@ -33,9 +33,8 @@ PROJECTS = [
     ('admissions', 'iscam-admissions.jpg', None, 'Forms · UX'),
     ('embassy', 'embassy.jpg', None, 'HTML · CSS · JS'),
 ]
-WORK = [1, 2, 3, 4, 5, 6]
-STUDY = [7, 8, 9]
-SAYS = [(1, 'iscam.png'), (2, 'RnR.png'), (3, 'RMK.png')]
+WORK = [1, 2, 5, 6]
+STUDY = [7, 8]
 TOOLS = [
     ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'WebGL', 'Canvas', 'Framer Motion', 'HTML5', 'CSS3 / SCSS', 'JavaScript'],
     ['PHP', 'WordPress', 'Python', 'SQL', 'Docker', 'Linux', 'nginx', 'GitHub Actions', 'Git', 'Java', 'C / C++', 'Android', 'SEO'],
@@ -67,8 +66,6 @@ def render(code, path, short, locale, d, en, version):
     journey = [f'<li class="jhead reveal">{esc(t("journey.work"))}</li>'] + [jitem(n, 'work') for n in WORK]
     journey += [f'<li class="jhead reveal">{esc(t("journey.study"))}</li>'] + [jitem(n, 'study') for n in STUDY]
 
-    says = [f'''<figure class="quote reveal"><span class="quote__mark" aria-hidden="true">“</span><blockquote>{esc(t(f"say.{n}.q"))}</blockquote>
-  <figcaption><img src="/assets/img/clients/{logo}" alt="" width="44" height="44" loading="lazy"><span><b>{esc(t(f"say.{n}.n"))}</b>{esc(t(f"say.{n}.r"))}</span></figcaption></figure>''' for n, logo in SAYS]
 
     rows = []
     for r, row in enumerate(TOOLS):
@@ -99,8 +96,8 @@ def render(code, path, short, locale, d, en, version):
         'description': t('meta.desc'),
         'email': 'mailto:' + EMAIL,
         'worksFor': {'@type': 'Organization', 'name': 'S.Innovation', 'url': 'https://sinnov.info/'},
-        'alumniOf': [{'@type': 'CollegeOrUniversity', 'name': 'Chandigarh University'},
-                     {'@type': 'CollegeOrUniversity', 'name': 'Maharishi Markandeshwar University'}],
+        'alumniOf': [{'@type': 'CollegeOrUniversity', 'name': 'Moscow Polytechnic University'},
+                     {'@type': 'CollegeOrUniversity', 'name': 'Chandigarh University'}],
         'knowsLanguage': ['mg', 'fr', 'en', 'ru', 'hi'],
         'sameAs': ['https://www.linkedin.com/in/manoa-fa/', 'https://github.com/manoafa'],
     }
@@ -108,7 +105,7 @@ def render(code, path, short, locale, d, en, version):
     blocks = {
         'hreflang': hreflang, 'langlist': langlist, 'redirect': redirect,
         'projects': '\n'.join(projects), 'journey': '\n'.join(journey),
-        'testimonials': '\n'.join(says), 'tools': '\n'.join(rows),
+        'tools': '\n'.join(rows),
         'jsonld': json.dumps(jsonld, ensure_ascii=False).replace('</', '<\\/'),
     }
     plain = {'lang': code, 'lang.code': short, 'url': SITE + path, 'home': path, 'email': EMAIL,
