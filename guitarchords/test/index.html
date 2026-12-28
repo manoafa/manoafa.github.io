@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>GuitarChords test</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{--bg:#f6f4ef;--fg:#1d2a2e;--mute:#5c696c;--line:#d5d3cb;--act:#0b6b63;--on:#fff;--bad:#a33a22}
+@media(prefers-color-scheme:dark){:root{--bg:#142023;--fg:#ecefe9;--mute:#a3b0b0;--line:#33464a;--act:#6fd0c2;--on:#10201f;--bad:#ff9c82}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,system-ui,sans-serif;padding:calc(20px + env(safe-area-inset-top)) 16px calc(40px + env(safe-area-inset-bottom))}
+main{max-width:600px;margin:auto}
+h1{font-size:26px;line-height:1.2;margin:0 0 4px}
+h2{font-size:19px;margin:0 0 4px}
+p{margin:0 0 12px}
+.mute{color:var(--mute)}
+section{border-top:1px solid var(--line);padding:20px 0}
+button{font:inherit;font-weight:600;min-height:48px;padding:10px 16px;border:0;border-radius:10px;background:var(--act);color:var(--on);margin:0 8px 8px 0}
+button:focus-visible,input:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+input[type=file]{font:inherit;width:100%;min-height:48px}
+output{display:block;font-weight:600;white-space:pre-wrap;overflow-wrap:anywhere}
+#warn{color:var(--bad);font-weight:600}
+#scroll{height:180px;overflow:hidden;border:1px solid var(--line);border-radius:10px;padding:0 12px;margin:8px 0}
+pre{font:14px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+</head>
+<body><main>
+<h1>GuitarChords test</h1>
+<p class="mute">A throwaway page to check what your iPhone allows. It holds made-up data only and sends nothing anywhere.</p>
+<p id="warn" hidden>Open this from the Home Screen icon. In Safari: Share, then Add to Home Screen.</p>
+
+<section><h2>1. Saved songs</h2>
+<p>Close the app fully and reopen it. The song and its date should still be here.</p>
+<output id="store">Checking…</output>
+</section>
+
+<section><h2>2. Protected storage</h2>
+<p>Asks iOS not to clear the app's songs when space runs low.</p>
+<button id="persist">Ask for protection</button><output id="persistOut"></output>
+</section>
+
+<section><h2>3. Offline</h2>
+<p>When this says ready, turn on airplane mode, close the app and reopen it.</p>
+<output id="offline">Checking…</output>
+</section>
+
+<section><h2>4. Screen awake</h2>
+<p>Start this, then leave the phone alone for 5 minutes. Low Power Mode should be off.</p>
+<button id="awake">Start 5-minute test</button><output id="awakeOut"></output>
+<div id="scroll" aria-hidden="true"></div>
+</section>
+
+<section><h2>5. Open a file</h2>
+<p>Pick a song file from the Files app. Try the ones you saved in step 6.</p>
+<input id="file" type="file" aria-label="Choose a song file"><output id="fileOut"></output>
+</section>
+
+<section><h2>6. Save a file</h2>
+<p>Choose Save to Files each time.</p>
+<button data-ext="json">Backup (.json)</button><button data-ext="cho">Song (.cho)</button><button data-ext="txt">Song (.txt)</button>
+<output id="shareOut"></output>
+</section>
+
+<section><h2>Results</h2>
+<p>Copy these and paste them back to Claude.</p>
+<button id="copy">Copy results</button><output id="copyOut"></output>
+<pre id="log"></pre>
+</section>
+</main>
+<script>
+// PROTOTYPE: throwaway. Answers "Does a home-screen web app hold up on the iPhone?"
+const $=id=>document.getElementById(id), res={}
+const installed=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches
+function note(k,v){res[k]=v;$('log').textContent=Object.entries(res).map(([k,v])=>k+': '+v).join('\n')}
+const when=t=>new Date(t).toLocaleString()
+const err=e=>e.name+': '+e.message
+note('opened from',installed?'home screen':'browser tab');$('warn').hidden=installed
+note('system',(navigator.userAgent.match(/OS [\d_]+|Android [\d.]+|Windows NT [\d.]+/)||['unknown'])[0]+', '+((navigator.userAgent.match(/Version\/[\d.]+/)||[''])[0]))
+
+const db=new Promise((ok,no)=>{const r=indexedDB.open('PROTOTYPE-guitarchords-test',1)
+ r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})
+async function kv(mode,fn){const d=await db;return new Promise((ok,no)=>{const t=d.transaction('kv',mode),q=fn(t.objectStore('kv'));t.oncomplete=()=>ok(q.result);t.onerror=()=>no(t.error)})}
+const SONG='{title: Test Song One}\n{artist: Test Artist}\n{key: G}\n\n[G]This is a [D/F#]line for [Em]testing\n[C]Here is a[Bb]nother line to [F#m7]try\n'
+;(async()=>{try{
+ const s=await kv('readonly',o=>o.get('song'))||{text:SONG,saved:Date.now(),opens:0}
+ s.opens++;await kv('readwrite',o=>o.put(s,'song'))
+ $('store').textContent=`Test Song One, saved ${when(s.saved)}. Opened ${s.opens} time${s.opens>1?'s':''}.`
+ note('song',`saved ${when(s.saved)}, opened ${s.opens}x`)
+}catch(e){$('store').textContent='Failed. '+err(e);note('song',err(e))}})()
+
+async function space(){if(!navigator.storage?.estimate)return'';const q=await navigator.storage.estimate();return ` (room for ${(q.quota/1e9).toFixed(1)} GB)`}
+navigator.storage?.persisted?.().then(async p=>{$('persistOut').textContent=p?'Already protected.':'Not protected yet.';note('protected at start',p+await space())})
+$('persist').onclick=async()=>{try{const p=await navigator.storage.persist();$('persistOut').textContent=p?'Protected.':'iOS said no.';note('protection asked',p)}catch(e){$('persistOut').textContent=err(e);note('protection asked',err(e))}}
+
+if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{
+ const t=navigator.onLine?'Ready for airplane mode.':'Opened while offline. It works.';$('offline').textContent=t;note('offline',t)
+}).catch(e=>{$('offline').textContent='Failed. '+err(e);note('offline',err(e))})}else{$('offline').textContent='Not supported here.';note('offline','unsupported')}
+
+$('scroll').innerHTML=Array.from({length:80},(_,i)=>`<p>Made-up line ${i+1}</p>`).join('')
+let lock,running=false
+$('awake').onclick=async()=>{if(running)return
+ try{lock=await navigator.wakeLock.request('screen')}catch(e){const m=navigator.wakeLock?err(e):'Not supported here.';$('awakeOut').textContent=m;note('awake',m);return}
+ running=true;let lost=false;const t0=Date.now(),LEN=300000
+ lock.addEventListener('release',()=>{if(!running)return;lost=true;running=false;const m=`Stopped after ${Math.round((Date.now()-t0)/1000)} s.`;$('awakeOut').textContent=m;note('awake',m)})
+ const box=$('scroll');box.scrollTop=0
+ const id=setInterval(()=>{if(lost)return clearInterval(id);const d=Date.now()-t0;box.scrollTop=(box.scrollHeight-box.clientHeight)*d/LEN
+  $('awakeOut').textContent=`Running, ${Math.max(0,Math.ceil((LEN-d)/1000))} s left.`
+  if(d>=LEN){clearInterval(id);running=false;lock.release();$('awakeOut').textContent='Stayed awake for 5 minutes.';note('awake','held for 5 min')}},100)}
+
+const picked=[]
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return
+ try{const t=await f.text();$('fileOut').textContent=`Read ${f.name}, ${t.length} characters.`;picked.push(`${f.name} (${f.type||'no type'}, ${t.length} chars)`)}
+ catch(x){$('fileOut').textContent=err(x);picked.push(f.name+' '+err(x))}
+ note('files opened',picked.join('; '));e.target.value=''}
+
+document.querySelectorAll('[data-ext]').forEach(b=>b.onclick=async()=>{const x=b.dataset.ext
+ const body=x==='json'?JSON.stringify({app:'GuitarChords test',songs:[SONG]},null,1):SONG
+ const f=new File([body],'guitarchords-test.'+x,{type:x==='json'?'application/json':'text/plain'})
+ let m
+ try{if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f]});m='shared'}
+  else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);m='sharing refused, tried a download'}}
+ catch(e){m=e.name==='AbortError'?'share sheet closed':err(e)}
+ $('shareOut').textContent=`.${x}: ${m}`;note('save .'+x,m)})
+
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('log').textContent);$('copyOut').textContent='Copied.'}catch(e){$('copyOut').textContent='Copy failed. Select the text below instead.'}}
+</script>
+</body></html>
